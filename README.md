@@ -20,10 +20,11 @@ Aplikasi web chat sederhana berbasis PHP, MySQL, dan AJAX. Pengguna dapat bergab
 ## Instalasi
 1. Clone repositori ini:
    ```bash
-   git clone https://github.com/username/txtlivechat.git```
+   git clone https://github.com/username/txtlivechat.git
 2. Buat database MySQL bernama chat_app
 3. Import tabel messages menggunakan SQL berikut:
-   ```CREATE TABLE messages (
+   ```bash
+   CREATE TABLE messages (
     id INT AUTO_INCREMENT PRIMARY KEY,
     username VARCHAR(50) NOT NULL,
     message TEXT NOT NULL,
@@ -31,7 +32,7 @@ Aplikasi web chat sederhana berbasis PHP, MySQL, dan AJAX. Pengguna dapat bergab
     created_at TIMESTAMP DEFAULT CURRENT_TIMESTAMP,
     updated_at TIMESTAMP NULL ON UPDATE CURRENT_TIMESTAMP,
     is_deleted BOOLEAN DEFAULT FALSE
-);```
+   );
 4. Sesuaikan konfigurasi database di config/database.php.
 5. Jalankan di server lokal (XAMPP/WAMP/Laragon) dan akses http://localhost/txtlivechat.
 
